@@ -1,10 +1,21 @@
 [
   {
+    "commit": "1a41cc17d1816f52089bdf3384d653739f0b0b7a",
+    "shortCommit": "1a41cc1",
+    "tree": "fa79c111dfab35d7d7449d7f37fb7e6eb4bfd02a",
+    "parent": "c8872f439b453775e264a1e38299acb2cf117d78",
+    "refs": "HEAD -> main, origin/main",
+    "subject": "Update WisdomSentences.json",
+    "body": "",
+    "author": "Florian Culié",
+    "commiter": "GitHub"
+  },
+  {
     "commit": "c8872f439b453775e264a1e38299acb2cf117d78",
     "shortCommit": "c8872f4",
     "tree": "b2d7d30d0d1c0ea06dbce557e6fdf73fb81a977a",
     "parent": "64b74419b387a02d8d25d575437428d26e85ddb4 12f7ce5f06fba9fed4f03b3f4364cf0b7d4ad1e0",
-    "refs": "HEAD -> main, origin/main",
+    "refs": "",
     "subject": "Merge pull request #50 from florianculie/fix/ci-node-22",
     "body": "fix: run the GitHub Pages build on Node 22",
     "author": "Florian Culié",
