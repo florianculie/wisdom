@@ -1,10 +1,21 @@
 [
   {
+    "commit": "82818fd8498c8a1c5b01d9309bb7cbaea48a583b",
+    "shortCommit": "82818fd",
+    "tree": "0f280ad44169f9a37fa157657d5a0decfd74e323",
+    "parent": "1a41cc17d1816f52089bdf3384d653739f0b0b7a",
+    "refs": "HEAD -> main, origin/main",
+    "subject": "Update WisdomSentences.json",
+    "body": "",
+    "author": "Florian Culié",
+    "commiter": "GitHub"
+  },
+  {
     "commit": "1a41cc17d1816f52089bdf3384d653739f0b0b7a",
     "shortCommit": "1a41cc1",
     "tree": "fa79c111dfab35d7d7449d7f37fb7e6eb4bfd02a",
     "parent": "c8872f439b453775e264a1e38299acb2cf117d78",
-    "refs": "HEAD -> main, origin/main",
+    "refs": "",
     "subject": "Update WisdomSentences.json",
     "body": "",
     "author": "Florian Culié",
